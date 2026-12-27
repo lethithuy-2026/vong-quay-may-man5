@@ -1,0 +1,30 @@
+PHẦN I. TRẮC NGHIỆM
+
+Câu 1. Trong hệ đếm nhị phân, mỗi bit có thể nhận bao nhiêu giá trị khác nhau?
+A. 1 giá trị
+B. 2 giá trị (0 và 1)
+C. 8 giá trị
+D. 10 giá trị
+
+Câu 2. Những thiết bị nào sau đây thuộc nhóm thiết bị đầu vào (Input) của máy tính?
+A. Bàn phím
+B. Màn hình
+C. Chuột quang
+D. Máy in
+
+PHẦN II. ĐÚNG SAI
+
+Câu 1. Cho các nhận định sau về tốc độ và vận tốc trong chuyển động thẳng:
+a) Tốc độ trung bình được tính bằng quãng đường đi được chia cho thời gian đi hết quãng đường đó.
+b) Đơn vị chuẩn của tốc độ trong hệ SI là km/h.
+c) Vận tốc là đại lượng vectơ có hướng cùng hướng với độ dịch chuyển.
+d) Trong mọi chuyển động cong, quãng đường luôn bằng độ lớn độ dịch chuyển.
+
+PHẦN III. TRẢ LỜI NGẮN
+
+Câu 1. Tổng số hạt proton và neutron trong hạt nhân nguyên tử được gọi là gì?
+Câu 2. Giá trị của 2 lũy thừa 10 bằng bao nhiêu?
+
+PHẦN IV. TỰ LUẬN
+
+Câu 1. Hãy giải thích vì sao ti thể được ví như "nhà máy năng lượng" của tế bào nhân thực?
